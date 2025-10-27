@@ -1,0 +1,16 @@
+{
+    "name": "omkar/testing_currency_convertor",
+    "description": "This is currency convertor package",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Omkar\\TestingCurrencyConvertor\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Omkar Munjpara"
+        }
+    ],
+    "require": {}
+}
